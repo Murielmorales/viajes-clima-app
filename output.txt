@@ -1,0 +1,4 @@
+=== DOCKER PS -A ===
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
+
+=== LOGS DE LA APLICACIÓN ===
